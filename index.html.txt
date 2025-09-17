@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arogya Mitra - SIH 2025 Presentation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #1a202c;
+            color: #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        .slide-container {
+            position: relative;
+            width: 100%;
+            max-width: 1200px;
+            height: 80vh;
+            background-color: #2d3748;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+            overflow: hidden;
+        }
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+            cursor: pointer;
+        }
+        .slide.active {
+            opacity: 1;
+            z-index: 10;
+        }
+        h1, h2 {
+            font-weight: 700;
+        }
+        .text-4xl { font-size: 2.25rem; }
+        .text-5xl { font-size: 3rem; }
+        .text-6xl { font-size: 4rem; }
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <div id="presentation-container" class="slide-container relative w-full max-w-7xl h-[80vh] bg-gray-800 rounded-3xl shadow-xl flex flex-col justify-center items-center p-8 overflow-hidden">
+        
+        <!-- Slide 1: Title & Problem Statement -->
+        <div id="slide1" class="slide active p-8">
+            <div class="text-center">
+                <h1 class="text-6xl text-white mb-4">"Arogya Mitra"</h1>
+                <h2 class="text-4xl text-blue-400 font-normal">Digital Health Records for Migrant Workers</h2>
+                <p class="mt-8 text-xl max-w-3xl leading-relaxed">Migrant workers often lack portable, secure, and accessible health records, leading to discontinuity of care and increased medical risks.</p>
+                <div class="absolute bottom-8 right-8 text-right text-sm">
+                    <p class="text-gray-400 font-bold mb-1">Team: Innovix</p>
+                    <p class="text-gray-400">Problem Code: SIH25083 | Theme: Healthcare</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 2: Problem Summary & Team Details -->
+        <div id="slide2" class="slide p-8">
+            <h1 class="text-5xl text-blue-400 mb-8 text-center">Problem Summary & Our Team</h1>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-5xl">
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-4">Problem Statement Summary</h3>
+                    <p class="text-lg">Migrant workers often lack portable, secure, and accessible health records, leading to discontinuity of care and increased medical risks.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-4">Meet the Team</h3>
+                    <ul class="text-lg space-y-2">
+                        <li><span class="font-bold">Sucharita:</span> Team Lead, Backend Development</li>
+                        <li><span class="font-bold">Ved:</span> UI/UX Designer</li>
+                        <li><span class="font-bold">Abhinav:</span> Frontend Developer</li>
+                        <li><span class="font-bold">Vedant:</span> Cloud Integration & DevOps</li>
+                        <li><span class="font-bold">Aditya:</span> Security & Database</li>
+                        <li><span class="font-bold">Harshvardhan:</span> Testing, Documentation & User Training</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Solution & Uniqueness -->
+        <div id="slide3" class="slide p-8">
+            <h1 class="text-5xl text-blue-400 mb-8">The "Arogya Mitra" Solution</h1>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-5xl">
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-4">Solution Overview</h3>
+                    <p class="text-lg">A secure, Aadhaar-enabled, multi-lingual digital health record platform designed for migrant workers. It works seamlessly both online and offline.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-4">Key Innovations</h3>
+                    <ul class="text-lg space-y-2">
+                        <li>**Aadhaar Authentication:** Biometric-level secure identity.</li>
+                        <li>**Offline First Approach:** Data entry and access anywhere.</li>
+                        <li>**Multi-lingual Interface:** Simple, intuitive UI in regional languages.</li>
+                        <li>**End-to-End Encryption:** Your health data is your private property.</li>
+                    </ul>
+                </div>
+                <div class="col-span-1 md:col-span-2 text-center mt-6">
+                    <h3 class="text-3xl text-green-400">Our Value Proposition:</h3>
+                    <p class="text-xl mt-2">We empower every migrant worker with lifelong, secure, and accessible control over their personal health records.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: User Journey & Core Features -->
+        <div id="slide4" class="slide p-8">
+            <h1 class="text-5xl text-blue-400 mb-8">User Journey & Core Features</h1>
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-12 w-full max-w-5xl">
+                <div class="flex-1">
+                    <h3 class="text-2xl text-white font-bold mb-4">Simple, Secure User Journey</h3>
+                    <ul class="text-lg space-y-4">
+                        <li class="p-4 bg-gray-700 rounded-2xl flex items-center gap-4">
+                            <span class="text-3xl">1.</span>
+                            <div>
+                                <p class="font-bold">Onboard:</p>
+                                <p>Register/Login with Aadhaar authentication.</p>
+                            </div>
+                        </li>
+                        <li class="p-4 bg-gray-700 rounded-2xl flex items-center gap-4">
+                            <span class="text-3xl">2.</span>
+                            <div>
+                                <p class="font-bold">Access:</p>
+                                <p>Add or view health records (prescriptions, test results, reports).</p>
+                            </div>
+                        </li>
+                        <li class="p-4 bg-gray-700 rounded-2xl flex items-center gap-4">
+                            <span class="text-3xl">3.</span>
+                            <div>
+                                <p class="font-bold">Sync:</p>
+                                <p>Offline data is automatically and securely synced to the cloud.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="flex-1">
+                    <h3 class="text-2xl text-white font-bold mb-4">Core Features</h3>
+                    <ul class="text-lg space-y-2">
+                        <li><span class="text-green-400 mr-2">&bull;</span> Secure Login via Aadhaar</li>
+                        <li><span class="text-green-400 mr-2">&bull;</span> Record Management</li>
+                        <li><span class="text-green-400 mr-2">&bull;</span> Localized Experience</li>
+                        <li><span class="text-green-400 mr-2">&bull;</span> Always Accessible</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Technical Architecture & Security -->
+        <div id="slide5" class="slide p-8">
+            <h1 class="text-5xl text-blue-400 mb-8">Technical Architecture & Security</h1>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-5xl">
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-4">Our Tech Stack</h3>
+                    <ul class="text-lg space-y-2">
+                        <li>**Frontend:** ReactJS (Progressive Web App)</li>
+                        <li>**Backend:** Node.js with Express.js</li>
+                        <li>**Database:** MongoDB</li>
+                        <li>**Cloud:** Firebase</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-4">System Architecture</h3>
+                    <ul class="text-lg space-y-2">
+                        <li>**Frontend PWA:** Service workers for offline.</li>
+                        <li>**Encrypted LocalDB:** IndexedDB stores data securely.</li>
+                        <li>**Backend Sync Module:** Manages secure data transfers.</li>
+                    </ul>
+                </div>
+                <div class="col-span-1 md:col-span-2 bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-4">Fortified Security</h3>
+                    <ul class="text-lg space-y-2">
+                        <li>**Encryption:** JWT for sessions, AES-256 for data.</li>
+                        <li>**Compliance:** Designed with data privacy standards in mind.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Feasibility, Impact & Execution -->
+        <div id="slide6" class="slide p-8">
+            <h1 class="text-5xl text-blue-400 mb-8">Feasibility, Impact & Execution</h1>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-5xl text-center">
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-2">Feasibility</h3>
+                    <p>Works on standard smartphones and in rural/urban areas.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-2">Impact</h3>
+                    <p>Enables continuity of care and boosts public health monitoring.</p>
+                </div>
+                <div class="bg-gray-700 p-6 rounded-2xl">
+                    <h3 class="text-2xl text-white font-bold mb-2">Roadmap</h3>
+                    <p>Requirement analysis > PWA dev > Pilot deployment.</p>
+                </div>
+            </div>
+            <div class="mt-8">
+                <h3 class="text-2xl text-white font-bold mb-4">Risk Mitigation</h3>
+                <ul class="text-lg space-y-2">
+                    <li>**Privacy Concerns:** Addressed with robust encryption.</li>
+                    <li>**User Adoption:** Solved with a user-friendly, multi-lingual interface.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 7: Demo & The Future -->
+        <div id="slide7" class="slide p-8">
+            <h1 class="text-5xl text-blue-400 mb-8">Live Demo & Our Vision</h1>
+            <div class="flex flex-col md:flex-row items-center gap-12 w-full max-w-5xl">
+                <div class="flex-1 text-center">
+                    <h3 class="text-2xl text-white font-bold mb-4">Live Demo</h3>
+                    <p class="text-lg">Scan the QR code to experience a live prototype of our solution.</p>
+                    <div class="w-48 h-48 bg-gray-700 rounded-lg mt-4 flex items-center justify-center text-lg">
+                        <p>[QR CODE HERE]</p>
+                    </div>
+                </div>
+                <div class="flex-1 text-center md:text-left">
+                    <h3 class="text-2xl text-white font-bold mb-4">Our Vision</h3>
+                    <p class="text-xl">To build a future where every single migrant worker in India has universal, secure, and digital access to their health records, ensuring they are never without their medical history.</p>
+                </div>
+            </div>
+            <p class="text-3xl text-white font-bold mt-12">Thank you.</p>
+        </div>
+    </div>
+
+    <!-- Navigation Buttons - now in a separate container -->
+    <div class="mt-8 flex gap-4">
+        <button id="prevBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50">
+            Previous
+        </button>
+        <button id="nextBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50">
+            Next
+        </button>
+    </div>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const presentationContainer = document.getElementById('presentation-container');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.remove('active');
+                if (i === index) {
+                    slide.classList.add('active');
+                }
+            });
+            prevBtn.disabled = index === 0;
+            nextBtn.disabled = index === slides.length - 1;
+            prevBtn.classList.toggle('opacity-50', prevBtn.disabled);
+            nextBtn.classList.toggle('opacity-50', nextBtn.disabled);
+        }
+
+        // Advance to the next slide by clicking anywhere on the presentation container
+        presentationContainer.addEventListener('click', (e) => {
+            // Check if the click was on a button within the presentation container
+            if (e.target.closest('button')) {
+                return;
+            }
+            // Advance to the next slide if not at the end
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        });
+
+        // Event listener for the "Next" button
+        nextBtn.addEventListener('click', (e) => {
+            e.stopPropagation(); // Prevent container click event from firing
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        });
+
+        // Event listener for the "Previous" button
+        prevBtn.addEventListener('click', (e) => {
+            e.stopPropagation(); // Prevent container click event from firing
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        });
+
+        // Initial state
+        showSlide(currentSlide);
+    </script>
+
+</body>
+</html>
